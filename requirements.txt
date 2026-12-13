@@ -1,0 +1,12 @@
+# 实测验证环境：Python 3.10–3.12（Linux RTX 4090 / CUDA）
+# 实测锁定版本标注于行末注释，建议至少满足以下最低版本：
+chronos-forecasting>=3.0.0     # 实测: 3.0.0
+peft>=0.21.0                   # 实测: 0.21.3
+transformers>=4.48.0           # 实测: 5.15.0
+torch>=2.5.0                   # 实测: 2.9.1
+accelerate>=1.0.0              # 实测: 1.15.0
+safetensors>=0.4.0             # 实测: 0.8.0
+pandas>=2.2.0                  # 实测: 2.3.3
+numpy>=2.0.0                   # 实测: 2.2.6
+pyarrow>=18.0.0                # 实测: 25.0.1
+pytest>=8.0.0
