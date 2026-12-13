@@ -1,5 +1,7 @@
 # LightX Crossformer：main
 
+> **分支 `experiment/chronos2-cleanroom-30min` 新增**：全厂统一 **30 分钟分辨率洁净室压力预测模型（`Model_U_30min` / Chronos-2 LoRA + V2 工况不确定性门控）**、4.7 MB LoRA 权重、零基础复现与推理指南已独立打包在 [`experiments/chronos2_cleanroom_30min/README.md`](experiments/chronos2_cleanroom_30min/README.md)。下方保留 `main` 分支原有的 128 特征 Crossformer 文档与契约不变。
+
 本分支用于：**ALL90训练与已发布模型，另保留27输出历史实验入口**。
 
 **2026-11-10独立使用补齐：** 安装、原始数据转换、特征处理、训练、恢复及推理的完整步骤见 [USAGE.md](USAGE.md)。其他人不需要作者电脑路径或外部模型库。检查入口为 `python tools/check_install.py --training --models`，测试入口为 `python -m pytest -q`；本次验证不启动正式训练。
