@@ -1,0 +1,47 @@
+{
+  "model": "./finetuned-ckpt",
+  "input_features": [
+    "洁净室压力(mBar)",
+    "H13压差(mBar)",
+    "打印层",
+    "风速(m/s)",
+    "风频(Hz)",
+    "大充气运行",
+    "排气运行",
+    "风机运行",
+    "舱压运行",
+    "旋风",
+    "管道压力(mBar)",
+    "过滤压力(mBar)",
+    "设反吹P(mBar)",
+    "设过滤报警P(mBar)",
+    "设洁净室报警P(mBar)",
+    "设H13报警P(mBar)",
+    "设反吹风速(m/s)",
+    "setpoints_available"
+  ],
+  "targets": [
+    "洁净室压力(mBar)"
+  ],
+  "covariates": [
+    "H13压差(mBar)",
+    "打印层",
+    "风速(m/s)",
+    "风频(Hz)",
+    "大充气运行",
+    "排气运行",
+    "风机运行",
+    "舱压运行",
+    "旋风",
+    "管道压力(mBar)",
+    "过滤压力(mBar)",
+    "设反吹P(mBar)",
+    "设过滤报警P(mBar)",
+    "设洁净室报警P(mBar)",
+    "设H13报警P(mBar)",
+    "设反吹风速(m/s)",
+    "setpoints_available"
+  ],
+  "context_length": 288,
+  "prediction_length": 72
+}

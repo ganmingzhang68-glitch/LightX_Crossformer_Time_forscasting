@@ -1,0 +1,187 @@
+{
+  "version": "5min_v2",
+  "recommended_strategy": "M6_v2_unc",
+  "model_id": "Model_U_5min_6h",
+  "target": "洁净室压力(mBar)",
+  "freq": "5min",
+  "context_length": 288,
+  "prediction_length": 72,
+  "description": "单模型 Model_U_5min_6h (288->72, 5min) + LOHO-CV 单调三态门控 + q90-q10 不确定性衰减策略 M6_v2_unc。",
+  "M6_v2_unc": {
+    "type": "5min_single",
+    "prefix": "m6",
+    "segments": [
+      [
+        "0_15m",
+        0,
+        3
+      ],
+      [
+        "15_30m",
+        3,
+        6
+      ],
+      [
+        "30m_1h",
+        6,
+        12
+      ],
+      [
+        "1_2h",
+        12,
+        24
+      ],
+      [
+        "2_6h",
+        24,
+        72
+      ]
+    ],
+    "weights": {
+      "idle": {
+        "0_15m": 0.42,
+        "15_30m": 0.42,
+        "30m_1h": 0.42,
+        "1_2h": 0.42,
+        "2_6h": 0.0
+      },
+      "active_steady": {
+        "0_15m": 0.5,
+        "15_30m": 0.82,
+        "30m_1h": 0.82,
+        "1_2h": 0.86,
+        "2_6h": 0.82
+      },
+      "active_trans": {
+        "0_15m": 0.0,
+        "15_30m": 0.0,
+        "30m_1h": 0.0,
+        "1_2h": 0.0,
+        "2_6h": 0.0
+      }
+    },
+    "uncertainty": {
+      "alpha": 0.1,
+      "cap": null,
+      "iqr_ref": 2.3913917541503906,
+      "cv_baseline_primary": 6.404010002478069,
+      "cv_best_primary": 6.293252023896643
+    },
+    "diagnostics": {
+      "idle": {
+        "0_15m": {
+          "n_samples": 145,
+          "n_hosts": 17,
+          "w_raw": 0.42,
+          "cv_skill": 0.06391089275229556,
+          "host_win_frac": 0.6470588235294118,
+          "kept": true
+        },
+        "15_30m": {
+          "n_samples": 145,
+          "n_hosts": 17,
+          "w_raw": 0.42,
+          "cv_skill": 0.07292739323102537,
+          "host_win_frac": 0.7647058823529411,
+          "kept": true
+        },
+        "30m_1h": {
+          "n_samples": 145,
+          "n_hosts": 17,
+          "w_raw": 0.42,
+          "cv_skill": 0.13232432763802926,
+          "host_win_frac": 0.8823529411764706,
+          "kept": true
+        },
+        "1_2h": {
+          "n_samples": 145,
+          "n_hosts": 17,
+          "w_raw": 0.42,
+          "cv_skill": 0.09603077420648853,
+          "host_win_frac": 0.7647058823529411,
+          "kept": true
+        },
+        "2_6h": {
+          "n_samples": 145,
+          "n_hosts": 17,
+          "w_raw": 0.02,
+          "cv_skill": -0.012872121585645324,
+          "host_win_frac": 0.0,
+          "kept": false
+        }
+      },
+      "active_steady": {
+        "0_15m": {
+          "n_samples": 80,
+          "n_hosts": 11,
+          "w_raw": 0.5,
+          "cv_skill": 0.020111996992926984,
+          "host_win_frac": 0.8181818181818182,
+          "kept": true
+        },
+        "15_30m": {
+          "n_samples": 80,
+          "n_hosts": 12,
+          "w_raw": 0.82,
+          "cv_skill": 0.14659522142767045,
+          "host_win_frac": 0.8333333333333334,
+          "kept": true
+        },
+        "30m_1h": {
+          "n_samples": 80,
+          "n_hosts": 12,
+          "w_raw": 0.82,
+          "cv_skill": 0.10472478172315958,
+          "host_win_frac": 0.9166666666666666,
+          "kept": true
+        },
+        "1_2h": {
+          "n_samples": 80,
+          "n_hosts": 11,
+          "w_raw": 0.86,
+          "cv_skill": 0.06064997511377723,
+          "host_win_frac": 0.8181818181818182,
+          "kept": true
+        },
+        "2_6h": {
+          "n_samples": 80,
+          "n_hosts": 12,
+          "w_raw": 0.82,
+          "cv_skill": 0.03470786381056634,
+          "host_win_frac": 0.6666666666666666,
+          "kept": true
+        }
+      },
+      "active_trans": {
+        "0_15m": {
+          "n_samples": 30,
+          "n_hosts": 12,
+          "w_raw": 0.1,
+          "cv_skill": -0.0430127438664758,
+          "host_win_frac": 0.4166666666666667,
+          "kept": false
+        },
+        "15_30m": {
+          "n_samples": 30,
+          "kept": false,
+          "reason": "monotonic_cap_zero"
+        },
+        "30m_1h": {
+          "n_samples": 30,
+          "kept": false,
+          "reason": "monotonic_cap_zero"
+        },
+        "1_2h": {
+          "n_samples": 30,
+          "kept": false,
+          "reason": "monotonic_cap_zero"
+        },
+        "2_6h": {
+          "n_samples": 30,
+          "kept": false,
+          "reason": "monotonic_cap_zero"
+        }
+      }
+    }
+  }
+}

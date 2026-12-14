@@ -1,0 +1,4 @@
+*.safetensors binary
+artifacts/**/*.json text eol=lf
+artifacts/SHA256SUMS.txt text eol=lf
+scripts/*.sh text eol=lf
