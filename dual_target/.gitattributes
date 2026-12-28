@@ -1,0 +1,6 @@
+*.pt binary
+*.safetensors binary
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+SHA256SUMS text eol=lf

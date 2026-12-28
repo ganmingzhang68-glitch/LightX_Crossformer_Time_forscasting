@@ -1,0 +1,25 @@
+{
+  "features": {
+    "H13压差(mBar)": {
+      "min_valid": 0.0,
+      "max_valid": 95.0
+    },
+    "洁净室压力(mBar)": {
+      "min_valid": -99.5,
+      "max_valid": 99.5
+    },
+    "风速(m/s)": {
+      "min_valid": 0.0
+    },
+    "风频(Hz)": {
+      "min_valid": 0.0
+    },
+    "打印层": {
+      "min_valid": 0.0
+    },
+    "旋风": {
+      "zero_snap_abs_lt": 1e-06
+    },
+    "管道压力(mBar)": {}
+  }
+}

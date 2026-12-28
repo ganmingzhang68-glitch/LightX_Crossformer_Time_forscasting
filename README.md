@@ -1,4 +1,12 @@
-# LightX Crossformer：main
+# LightX 双目标压力预测
+
+本分支提供 **Crossformer 和 Chronos-2 LoRA 的 6 套双目标权重**。每套模型同时预测 H13 压差与洁净室压力。数据间隔为 10 分钟，可选 12、24、48 小时预测。
+
+**从 [dual_target 使用指南](dual_target/README.md) 开始**，按需查看 [权重](dual_target/weights)、[训练步骤](dual_target/TRAINING.md) 和 [验证结果](dual_target/VALIDATION.md)。请在 `dual_target` 目录安装独立依赖并运行命令。下方历史版本有不同的特征、采样间隔和预测接口。
+
+---
+
+## 原 main 分支的 ALL90 使用说明
 
 本分支用于：**ALL90训练与已发布模型，另保留27输出历史实验入口**。
 

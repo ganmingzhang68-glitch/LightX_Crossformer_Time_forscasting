@@ -1,0 +1,8 @@
+-r requirements-crossformer.txt
+chronos-forecasting==3.0.0
+peft==0.21.3
+accelerate==1.15.0
+transformers==5.15.0
+huggingface-hub==1.27.0
+safetensors==0.8.0
+einops==0.8.1

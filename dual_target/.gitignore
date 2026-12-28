@@ -1,0 +1,8 @@
+/outputs/
+/data/
+/.cache/
+/base_model/
+*.npz
+*.parquet
+*.csv
+.env
